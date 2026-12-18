@@ -3,7 +3,7 @@
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CATEGORIES = {"development", "design", "daily"}
+CATEGORIES = {"product", "design", "development", "quality", "security", "operations", "daily", "other"}
 MAX_FILE = 256 * 1024
 MAX_FILES = 40
 
