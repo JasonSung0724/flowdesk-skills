@@ -34,4 +34,4 @@ A numbered list per flow is enough; a simple diagram (Mermaid) when there are re
 Walk it as a first-time user, then as someone in a hurry who has done it fifty times. Both should be comfortable.
 
 ## When a tool you need is missing
-Reading existing designs needs access to the design files. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Figma), and what you did instead. A check that wasn't run is reported as not run.
+Reading existing designs needs access to the design files. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Hakenly: Settings → Connections → Figma), and what you did instead. A check that wasn't run is reported as not run.

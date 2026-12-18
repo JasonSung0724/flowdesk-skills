@@ -40,4 +40,4 @@ Put the tenant id on every row that belongs to one and in every query and unique
 Walk the top queries against the schema. Try to create an invalid state: if the database allows it, a bug will find it.
 
 ## When a tool you need is missing
-Inspecting the real schema needs a database connection. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → PostgreSQL, MySQL or Supabase), and what you did instead. A check that wasn't run is reported as not run.
+Inspecting the real schema needs a database connection. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Hakenly: Settings → Connections → PostgreSQL, MySQL or Supabase), and what you did instead. A check that wasn't run is reported as not run.

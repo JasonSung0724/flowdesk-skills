@@ -41,4 +41,4 @@ Run independent stages in parallel.
 Read the first error, not the last. Reproduce locally with the same command. If it fails only in CI, compare versions, environment and ordering.
 
 ## When a tool you need is missing
-Reading pipeline runs needs access to the repository host. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → GitHub, or the gh sign-in), and what you did instead. A check that wasn't run is reported as not run.
+Reading pipeline runs needs access to the repository host. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Hakenly: Settings → Connections → GitHub, or the gh sign-in), and what you did instead. A check that wasn't run is reported as not run.

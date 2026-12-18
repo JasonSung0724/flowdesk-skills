@@ -39,4 +39,4 @@ Aim for WCAG 2.2 AA. Most problems come from a few causes; check them in this or
 Report each finding with where, who is affected, the criterion, and the fix, ordered by how badly it blocks people.
 
 ## When a tool you need is missing
-The audit needs a browser tool and an automated checker (axe, Lighthouse). If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Playwright; the checkers run from the command line), and what you did instead. A check that wasn't run is reported as not run.
+The audit needs a browser tool and an automated checker (axe, Lighthouse). If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Hakenly: Settings → Connections → Playwright; the checkers run from the command line), and what you did instead. A check that wasn't run is reported as not run.

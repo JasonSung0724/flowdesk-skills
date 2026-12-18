@@ -34,7 +34,7 @@ Offer to file the actions as tasks with owners and dates, and to draft the summa
 Before starting, look at which tools you actually have for the notes, documents and the task tracker. If the one this request needs is missing or fails, stop and tell the user at once: don't answer from memory, and don't quietly do less. Say three things:
 1. **What is missing**: the service by name ("I have no connection to Gmail").
 2. **Where to set it up**:
-   - Gmail, Google Calendar, Google Drive: connect them in the Claude account (claude.ai → Settings → Connectors). In Flowdesk, also turn on Settings → Connections → Claude Code and Codex → "Also load their own connections", then start a new session. These work with Claude, not Codex.
-   - Notion, Slack, Jira, Linear: in Flowdesk, Settings → Connections, signed in and turned on for this role or project.
+   - Gmail, Google Calendar, Google Drive: connect them in the Claude account (claude.ai → Settings → Connectors). In Hakenly, also turn on Settings → Connections → Claude Code and Codex → "Also load their own connections", then start a new session. These work with Claude, not Codex.
+   - Notion, Slack, Jira, Linear: in Hakenly, Settings → Connections, signed in and turned on for this role or project.
    - Connected but failing (sign-in expired, permission denied, rate limited): quote the error and say which service to sign in to again.
 3. **What you can do meanwhile**: offer to work from content the user pastes or a file they point to.

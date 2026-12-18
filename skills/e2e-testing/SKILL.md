@@ -33,4 +33,4 @@ First ask whether the product is broken. Use the trace, screenshot or video. If 
 Run on every change to the main branch at least. Keep artifacts from failures. Watch the total time; split or parallelize before it becomes something people skip.
 
 ## When a tool you need is missing
-Driving the app needs a browser automation tool and the project's test runner. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Playwright; the runner is installed in the project), and what you did instead. A check that wasn't run is reported as not run.
+Driving the app needs a browser automation tool and the project's test runner. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Hakenly: Settings → Connections → Playwright; the runner is installed in the project), and what you did instead. A check that wasn't run is reported as not run.

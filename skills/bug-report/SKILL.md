@@ -36,4 +36,4 @@ One problem per report. Facts, not guesses about the cause: if you have a theory
 Ask: what were you trying to do, what did you do, what did you see, what did you expect? Then reproduce it yourself before filing.
 
 ## When a tool you need is missing
-Reproducing in the app needs a browser tool; filing needs the tracker. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Playwright, and Jira, Linear or GitHub), and what you did instead. A check that wasn't run is reported as not run.
+Reproducing in the app needs a browser tool; filing needs the tracker. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Hakenly: Settings → Connections → Playwright, and Jira, Linear or GitHub), and what you did instead. A check that wasn't run is reported as not run.

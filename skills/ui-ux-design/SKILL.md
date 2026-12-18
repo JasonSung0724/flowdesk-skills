@@ -48,4 +48,4 @@ Look at it (a screenshot, not the code) and answer: What is this for? Where does
 Render it and look. Check the narrow width, the empty state, the longest realistic content, and dark or light mode if both exist. If you could not look at it, say so.
 
 ## When a tool you need is missing
-Looking at the rendered screen needs a browser or a screenshot tool. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Playwright, turned on for this role or project; for designs, Figma), and what you did instead. A check that wasn't run is reported as not run.
+Looking at the rendered screen needs a browser or a screenshot tool. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Hakenly: Settings → Connections → Playwright, turned on for this role or project; for designs, Figma), and what you did instead. A check that wasn't run is reported as not run.

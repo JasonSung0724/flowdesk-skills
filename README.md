@@ -1,8 +1,8 @@
-# Flowdesk Skills
+# Hakenly Skills
 
-The public skill library for Flowdesk. Each skill is a folder with a `SKILL.md` in the open Agent Skills format, so it also works in Claude Code and other agents that read that format.
+The public skill library for Hakenly. Each skill is a folder with a `SKILL.md` in the open Agent Skills format, so it also works in Claude Code and other agents that read that format.
 
-Flowdesk reads `index.json` from this repository and shows the skills under **Settings → Skills → Library**. Installing one copies its folder into your workspace's Skill Center, where it is yours to edit.
+Hakenly reads `index.json` from this repository and shows the skills under **Settings → Skills → Library**. Installing one copies its folder into your workspace's Skill Center, where it is yours to edit.
 
 ## Skills
 
@@ -91,7 +91,7 @@ Flowdesk reads `index.json` from this repository and shows the skills under **Se
 |---|---|
 | `writing-skills` | Write or improve an agent skill (a SKILL.md) so agents load it at the right moment and follow it well |
 
-## Use without Flowdesk
+## Use without Hakenly
 
 Copy a skill's folder into `~/.claude/skills/` (or your project's `.claude/skills/`).
 

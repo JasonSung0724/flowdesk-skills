@@ -32,4 +32,4 @@ A release is planned before it starts. Never run production-affecting steps with
 Decide in advance what triggers it (an error rate, a failed smoke test, a broken key flow). When triggered, don't debate: roll back.
 
 ## When a tool you need is missing
-Releasing needs access to the repository host and the deploy platform. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → GitHub and the platform, or their command-line sign-in), and what you did instead. A check that wasn't run is reported as not run.
+Releasing needs access to the repository host and the deploy platform. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Hakenly: Settings → Connections → GitHub and the platform, or their command-line sign-in), and what you did instead. A check that wasn't run is reported as not run.

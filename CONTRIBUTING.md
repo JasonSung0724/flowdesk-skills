@@ -14,7 +14,7 @@
    Instructions: steps, checklists, examples.
    ```
 
-   In Flowdesk, **Settings → Skills → your skill → Show in Finder** gives you the folder to copy.
+   In Hakenly, **Settings → Skills → your skill → Show in Finder** gives you the folder to copy.
 3. Run `python3 scripts/build_index.py`. It checks the skill and rebuilds `index.json`. Set the new entry's `category` (`product`, `design`, `development`, `quality`, `security`, `operations`, `daily` or `other`) and `author` in `index.json`.
 4. Open a pull request.
 

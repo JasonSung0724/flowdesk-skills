@@ -5,8 +5,8 @@
       "id": "accessibility",
       "category": "design",
       "description": "Make an interface usable with a keyboard, a screen reader, low vision and reduced motion, and audit an existing one. Use when building UI, before release, or when asked for an accessibility review (WCAG).",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -16,7 +16,7 @@
       "category": "development",
       "description": "Design or review an HTTP/JSON API: resources, requests, responses, errors, versioning. Use before building endpoints, when writing a contract between services or frontend and backend, or when reviewing one.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -26,7 +26,7 @@
       "category": "development",
       "description": "Record a significant technical decision: the context, the options, the choice and its consequences. Use when choosing between approaches that will be costly to reverse, or when someone will later ask 'why is it like this?'.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -36,7 +36,7 @@
       "category": "development",
       "description": "Build server-side features well: layering, validation, transactions, authorization, tests. Use when implementing or reviewing endpoints, services, background jobs or business rules.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -45,8 +45,8 @@
       "id": "bug-report",
       "category": "quality",
       "description": "Write a bug report that can be acted on without a conversation, or turn a vague complaint into one. Use when filing a defect, sending work back with a failure, or triaging 'it doesn't work'.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -55,8 +55,8 @@
       "id": "ci-pipeline",
       "category": "operations",
       "description": "Set up or improve continuous integration and delivery: what runs on each change, in what order, and how to keep it fast and trustworthy. Use when adding or fixing CI, or when builds are slow or flaky.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -65,8 +65,8 @@
       "id": "clear-updates",
       "category": "daily",
       "description": "Write a status update, a reply or a handoff note that the reader understands in one pass. Use for progress reports, answers to stakeholders, summaries of finished work and messages written on the user's behalf.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -76,7 +76,7 @@
       "category": "quality",
       "description": "Review a diff, branch or pull request for correctness, risk and clarity, or prepare your own change for review. Use before merging, when asked to review, or after finishing a piece of work.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -86,7 +86,7 @@
       "category": "development",
       "description": "Get oriented in an unfamiliar codebase fast and reliably before changing it. Use when starting in a new repository, a new area of a large one, or when asked how something works.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -95,8 +95,8 @@
       "id": "data-modeling",
       "category": "development",
       "description": "Design a database schema: entities, relationships, constraints, indexes. Use when adding tables or collections, changing how data is stored, or reviewing a schema.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -105,8 +105,8 @@
       "id": "database-migrations",
       "category": "development",
       "description": "Change a database schema or backfill data safely, without downtime or data loss. Use when writing or reviewing a migration, adding or removing columns and indexes, or moving data.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -116,7 +116,7 @@
       "category": "development",
       "description": "Add, upgrade or audit third-party dependencies safely. Use when bumping versions, responding to a security advisory, choosing a library, or cleaning up what a project depends on.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -125,8 +125,8 @@
       "id": "design-system",
       "category": "design",
       "description": "Create, extend or apply a design system: tokens, components and their rules. Use when starting a product's UI foundations, adding a component, or bringing inconsistent screens into line.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -136,7 +136,7 @@
       "category": "development",
       "description": "Write documentation people can use: READMEs, how-to guides, references, explanations, code comments. Use when documenting a project or feature, or when existing docs are missing, stale or confusing.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -145,8 +145,8 @@
       "id": "e2e-testing",
       "category": "quality",
       "description": "Write and maintain reliable end-to-end tests that drive a real app through its UI. Use when adding browser or app tests for critical user journeys, or fixing flaky ones.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -155,8 +155,8 @@
       "id": "email-drafting",
       "category": "daily",
       "description": "Draft an email or message that gets read and answered. Use when writing or replying on the user's behalf: requests, follow-ups, declines, introductions, difficult news.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -166,7 +166,7 @@
       "category": "development",
       "description": "Handle failures deliberately: what to catch, what to surface, what to log, when to retry. Use when writing code that calls anything that can fail, or reviewing how a system behaves when things go wrong.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -176,7 +176,7 @@
       "category": "development",
       "description": "Wrap up finished work on a branch: clean commits, a clear description, and the right way to land it. Use when implementation is complete and it is time to commit, push or open a pull request.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -185,8 +185,8 @@
       "id": "frontend-implementation",
       "category": "development",
       "description": "Build user interfaces well: component structure, state, data fetching, every UI state, performance. Use when implementing or reviewing screens and components in a web or app frontend.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -196,7 +196,7 @@
       "category": "development",
       "description": "Use Git cleanly in a team: branches, commits, syncing, resolving conflicts, undoing mistakes. Use when starting work, committing, rebasing or merging, or when the repository is in a confusing state.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -205,8 +205,8 @@
       "id": "incident-response",
       "category": "operations",
       "description": "Handle a production incident: stabilize, communicate, find the cause, and learn from it. Use when something is broken for users, and afterwards for the write-up.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -215,8 +215,8 @@
       "id": "meeting-notes-to-actions",
       "category": "daily",
       "description": "Turn meeting notes, a transcript or a long thread into decisions and action items. Use after a meeting or discussion when someone needs to know what was agreed and who does what.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -225,8 +225,8 @@
       "id": "observability",
       "category": "operations",
       "description": "Make a running system understandable from outside: logs, metrics, traces, alerts. Use when adding monitoring to a service, deciding what to log, or designing alerts that people will trust.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -236,7 +236,7 @@
       "category": "development",
       "description": "Find and fix what makes something slow or heavy, by measuring. Use for slow pages, endpoints, queries, jobs, builds or high memory or CPU.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -246,7 +246,7 @@
       "category": "development",
       "description": "Turn a request into a short, checkable plan before writing code. Use for work that touches several files, has more than one reasonable approach, or would be expensive to redo.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -256,7 +256,7 @@
       "category": "product",
       "description": "Write a product spec: the problem, who has it, testable acceptance criteria and what is out of scope. Use when a request needs to become something a team can design, build and test.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -266,7 +266,7 @@
       "category": "development",
       "description": "Improve the structure of working code without changing what it does. Use when code is hard to change or understand, before adding a feature to tangled code, or when asked to clean up.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -275,8 +275,8 @@
       "id": "release-checklist",
       "category": "operations",
       "description": "Take a change to production safely: preparation, rollout, verification and rollback. Use when planning or performing a release or deploy.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -285,8 +285,8 @@
       "id": "research-brief",
       "category": "daily",
       "description": "Research a question across several sources and report a sourced, decision-ready answer. Use for comparisons, 'what are the options', background on a topic, or checking a claim.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -296,7 +296,7 @@
       "category": "product",
       "description": "Decide what to do first and what to leave out when there is more wanted than can be done. Use for backlog ordering, cutting a feature to a first version, or choosing between requests.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -306,7 +306,7 @@
       "category": "security",
       "description": "Review code or a design for security weaknesses: injection, broken access control, secrets, unsafe data handling. Use before merging or releasing changes that touch input, auth, data, files or dependencies.",
       "version": 3,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -316,7 +316,7 @@
       "category": "development",
       "description": "Keep a change limited to what was asked, in the style of the code around it. Use whenever editing an existing codebase.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -326,7 +326,7 @@
       "category": "development",
       "description": "Find the real cause of a bug, test failure or unexpected behavior before changing code. Use for any defect, flaky test, crash, performance regression or 'it worked yesterday'.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -336,7 +336,7 @@
       "category": "daily",
       "description": "Break a large or vague piece of work into small, concrete tasks that can be started and finished. Use when a goal feels too big, when planning a project, or when turning a request into a task list.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -346,7 +346,7 @@
       "category": "quality",
       "description": "Write the failing test before the code. Use when adding behavior, fixing a bug, or changing logic that has (or should have) tests.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -356,7 +356,7 @@
       "category": "quality",
       "description": "Plan what to test for a feature or change, derived from its requirements and risks. Use before testing a feature, when writing test cases from acceptance criteria, or when deciding how much testing is enough.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -366,7 +366,7 @@
       "category": "security",
       "description": "Think through how a system or feature could be attacked before building it, and decide what to do about it. Use when designing something that handles sensitive data, money, authentication or outside input.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -375,8 +375,8 @@
       "id": "triage-inbox",
       "category": "daily",
       "description": "Sort a pile of incoming items (messages, tickets, emails, notifications) into what needs action, by whom and when. Use when asked to go through an inbox, a channel, a ticket queue or a backlog.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -385,8 +385,8 @@
       "id": "ui-ux-design",
       "category": "design",
       "description": "Design or review a screen, flow or component so it is clear, calm and usable. Use when building new UI, restyling an existing one, or when the user says something looks off, crowded or confusing.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -395,8 +395,8 @@
       "id": "user-flows",
       "category": "design",
       "description": "Map how a person gets a job done step by step, with every screen and state on the way. Use before designing or building a multi-step feature, or when a flow feels confusing.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -406,7 +406,7 @@
       "category": "design",
       "description": "Write the words in an interface: labels, buttons, empty states, errors, confirmations. Use when adding or reviewing UI text, or when wording is unclear, long or inconsistent.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -416,7 +416,7 @@
       "category": "quality",
       "description": "Prove that work is complete before saying so. Use before reporting a task finished, a bug fixed, tests passing, or a change ready to merge.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -425,8 +425,8 @@
       "id": "weekly-review",
       "category": "daily",
       "description": "Review the week and plan the next: what got done, what slipped, what matters now. Use at the end or start of a week, or when the task list feels out of control.",
-      "version": 3,
-      "author": "Flowdesk",
+      "version": 4,
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -436,7 +436,7 @@
       "category": "development",
       "description": "Write or update a specification others will build on: what a part does, its interface and its rules. Use when work defines a contract, a data model or a design that later work depends on.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
@@ -446,7 +446,7 @@
       "category": "other",
       "description": "Write or improve an agent skill (a SKILL.md) so agents load it at the right moment and follow it well. Use when creating a new skill, or when an existing one is ignored, misapplied or too long.",
       "version": 2,
-      "author": "Flowdesk",
+      "author": "Hakenly",
       "files": [
         "SKILL.md"
       ]
