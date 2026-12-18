@@ -36,3 +36,6 @@ A liveness check (the process runs) and a readiness check (it can do its job, de
 
 ## Test it
 Break something on purpose in a safe environment. Did the alert fire? Could you find the cause from the logs and traces alone?
+
+## When a tool you need is missing
+Reading production signals needs access to the monitoring service. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Sentry, Datadog or Grafana), and what you did instead. A check that wasn't run is reported as not run.

@@ -36,3 +36,6 @@ Loading (skeleton or spinner, without layout jump), empty (what to do first), er
 
 ## Before done
 Run build, linter, type check and tests. Then look at it: narrow and wide, keyboard only, light and dark, slow network, each state. Report what was checked with screenshots or steps.
+
+## When a tool you need is missing
+Checking the screens needs a browser tool. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Playwright, turned on for this role or project), and what you did instead. A check that wasn't run is reported as not run.

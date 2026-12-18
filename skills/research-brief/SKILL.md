@@ -31,3 +31,6 @@ description: Research a question across several sources and report a sourced, de
 - Never invent a source, a quote or a number. If it wasn't found, say so.
 - Give confidence in plain words: confirmed, likely, unclear.
 - Don't pad. A short brief that answers the question beats a long survey.
+
+## When a tool you need is missing
+Research needs web search and page fetching. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Exa or Brave Search, when the agent's built-in search is unavailable), and what you did instead. A check that wasn't run is reported as not run.

@@ -38,3 +38,6 @@ Batched, resumable, idempotent, throttled. Log progress. Verify with counts and 
 
 ## Before running
 State what it does, how long it should take, what it locks, how it is verified and how it is undone. Set a lock timeout so it fails fast instead of queueing behind traffic.
+
+## When a tool you need is missing
+Inspecting the real schema and data volume needs a database connection. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → PostgreSQL, MySQL or Supabase), and what you did instead. A check that wasn't run is reported as not run.

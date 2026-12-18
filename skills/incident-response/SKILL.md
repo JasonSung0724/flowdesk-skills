@@ -35,3 +35,6 @@ Within a few days, write it up, blamelessly:
 - **Actions**: specific, owned, dated. Few and done beats many and forgotten.
 
 People acted on what they knew at the time. The question is never "who", always "what made this possible, and what would have caught it sooner?"
+
+## When a tool you need is missing
+Reading production signals needs access to monitoring, logs and the deploy platform. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Sentry, Datadog, Grafana, PagerDuty, and the platform's connection or command-line sign-in), and what you did instead. A check that wasn't run is reported as not run.

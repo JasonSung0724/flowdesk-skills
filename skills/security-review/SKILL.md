@@ -43,3 +43,6 @@ What changed? New endpoints, inputs, file handling, auth logic, queries, depende
 
 ## Report
 For each finding: severity (critical, high, medium, low), where, how it could be exploited in a sentence, and the fix. Lead with what must change before release. Say what was reviewed and what was not. Never include working exploit code or real secrets in the report.
+
+## When a tool you need is missing
+Dependency and secret scans need the ecosystem's audit tools on the command line. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (installed in the project or on this machine), and what you did instead. A check that wasn't run is reported as not run.

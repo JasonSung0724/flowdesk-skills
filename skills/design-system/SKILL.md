@@ -34,3 +34,6 @@ For each one write down:
 
 ## Applying it to existing screens
 Replace raw values with tokens first (no visible change), then swap hand-made controls for components, one area at a time, looking at the result after each.
+
+## When a tool you need is missing
+Reading existing designs needs access to the design files. If you don't have it, or it fails, say so at once instead of skipping the step or claiming it was done: name what is missing, where it is set up (in Flowdesk: Settings → Connections → Figma), and what you did instead. A check that wasn't run is reported as not run.

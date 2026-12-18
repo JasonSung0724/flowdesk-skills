@@ -5,7 +5,7 @@
       "id": "accessibility",
       "category": "design",
       "description": "Make an interface usable with a keyboard, a screen reader, low vision and reduced motion, and audit an existing one. Use when building UI, before release, or when asked for an accessibility review (WCAG).",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -45,7 +45,7 @@
       "id": "bug-report",
       "category": "quality",
       "description": "Write a bug report that can be acted on without a conversation, or turn a vague complaint into one. Use when filing a defect, sending work back with a failure, or triaging 'it doesn't work'.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -55,7 +55,7 @@
       "id": "ci-pipeline",
       "category": "operations",
       "description": "Set up or improve continuous integration and delivery: what runs on each change, in what order, and how to keep it fast and trustworthy. Use when adding or fixing CI, or when builds are slow or flaky.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -65,7 +65,7 @@
       "id": "clear-updates",
       "category": "daily",
       "description": "Write a status update, a reply or a handoff note that the reader understands in one pass. Use for progress reports, answers to stakeholders, summaries of finished work and messages written on the user's behalf.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -95,7 +95,7 @@
       "id": "data-modeling",
       "category": "development",
       "description": "Design a database schema: entities, relationships, constraints, indexes. Use when adding tables or collections, changing how data is stored, or reviewing a schema.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -105,7 +105,7 @@
       "id": "database-migrations",
       "category": "development",
       "description": "Change a database schema or backfill data safely, without downtime or data loss. Use when writing or reviewing a migration, adding or removing columns and indexes, or moving data.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -125,7 +125,7 @@
       "id": "design-system",
       "category": "design",
       "description": "Create, extend or apply a design system: tokens, components and their rules. Use when starting a product's UI foundations, adding a component, or bringing inconsistent screens into line.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -145,7 +145,7 @@
       "id": "e2e-testing",
       "category": "quality",
       "description": "Write and maintain reliable end-to-end tests that drive a real app through its UI. Use when adding browser or app tests for critical user journeys, or fixing flaky ones.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -155,7 +155,7 @@
       "id": "email-drafting",
       "category": "daily",
       "description": "Draft an email or message that gets read and answered. Use when writing or replying on the user's behalf: requests, follow-ups, declines, introductions, difficult news.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -185,7 +185,7 @@
       "id": "frontend-implementation",
       "category": "development",
       "description": "Build user interfaces well: component structure, state, data fetching, every UI state, performance. Use when implementing or reviewing screens and components in a web or app frontend.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -205,7 +205,7 @@
       "id": "incident-response",
       "category": "operations",
       "description": "Handle a production incident: stabilize, communicate, find the cause, and learn from it. Use when something is broken for users, and afterwards for the write-up.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -215,7 +215,7 @@
       "id": "meeting-notes-to-actions",
       "category": "daily",
       "description": "Turn meeting notes, a transcript or a long thread into decisions and action items. Use after a meeting or discussion when someone needs to know what was agreed and who does what.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -225,7 +225,7 @@
       "id": "observability",
       "category": "operations",
       "description": "Make a running system understandable from outside: logs, metrics, traces, alerts. Use when adding monitoring to a service, deciding what to log, or designing alerts that people will trust.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -275,7 +275,7 @@
       "id": "release-checklist",
       "category": "operations",
       "description": "Take a change to production safely: preparation, rollout, verification and rollback. Use when planning or performing a release or deploy.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -285,7 +285,7 @@
       "id": "research-brief",
       "category": "daily",
       "description": "Research a question across several sources and report a sourced, decision-ready answer. Use for comparisons, 'what are the options', background on a topic, or checking a claim.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -305,7 +305,7 @@
       "id": "security-review",
       "category": "security",
       "description": "Review code or a design for security weaknesses: injection, broken access control, secrets, unsafe data handling. Use before merging or releasing changes that touch input, auth, data, files or dependencies.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -375,7 +375,7 @@
       "id": "triage-inbox",
       "category": "daily",
       "description": "Sort a pile of incoming items (messages, tickets, emails, notifications) into what needs action, by whom and when. Use when asked to go through an inbox, a channel, a ticket queue or a backlog.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -385,7 +385,7 @@
       "id": "ui-ux-design",
       "category": "design",
       "description": "Design or review a screen, flow or component so it is clear, calm and usable. Use when building new UI, restyling an existing one, or when the user says something looks off, crowded or confusing.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -395,7 +395,7 @@
       "id": "user-flows",
       "category": "design",
       "description": "Map how a person gets a job done step by step, with every screen and state on the way. Use before designing or building a multi-step feature, or when a flow feels confusing.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
@@ -425,7 +425,7 @@
       "id": "weekly-review",
       "category": "daily",
       "description": "Review the week and plan the next: what got done, what slipped, what matters now. Use at the end or start of a week, or when the task list feels out of control.",
-      "version": 1,
+      "version": 2,
       "author": "Flowdesk",
       "files": [
         "SKILL.md"
