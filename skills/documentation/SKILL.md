@@ -1,6 +1,6 @@
 ---
 name: documentation
-description: Write documentation people can use: READMEs, how-to guides, references, explanations, code comments. Use when documenting a project or feature, or when existing docs are missing, stale or confusing.
+description: "Write documentation people can use: READMEs, how-to guides, references, explanations, code comments. Use when documenting a project or feature, or when existing docs are missing, stale or confusing."
 ---
 
 # Documentation

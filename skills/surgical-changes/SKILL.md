@@ -1,6 +1,6 @@
 ---
 name: surgical-changes
-description: Keep a change limited to what was asked, in the style of the code around it. Use whenever editing an existing codebase.
+description: "Keep a change limited to what was asked, in the style of the code around it. Use whenever editing an existing codebase."
 ---
 
 # Surgical changes

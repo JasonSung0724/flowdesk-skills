@@ -1,6 +1,6 @@
 ---
 name: dependency-upgrades
-description: Add, upgrade or audit third-party dependencies safely. Use when bumping versions, responding to a security advisory, choosing a library, or cleaning up what a project depends on.
+description: "Add, upgrade or audit third-party dependencies safely. Use when bumping versions, responding to a security advisory, choosing a library, or cleaning up what a project depends on."
 ---
 
 # Dependency upgrades

@@ -1,6 +1,6 @@
 ---
 name: research-brief
-description: Research a question across several sources and report a sourced, decision-ready answer. Use for comparisons, 'what are the options', background on a topic, or checking a claim.
+description: "Research a question across several sources and report a sourced, decision-ready answer. Use for comparisons, 'what are the options', background on a topic, or checking a claim."
 ---
 
 # Research brief

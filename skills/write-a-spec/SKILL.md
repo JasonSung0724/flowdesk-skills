@@ -1,6 +1,6 @@
 ---
 name: write-a-spec
-description: Write or update a specification others will build on: what a part does, its interface and its rules. Use when work defines a contract, a data model or a design that later work depends on.
+description: "Write or update a specification others will build on: what a part does, its interface and its rules. Use when work defines a contract, a data model or a design that later work depends on."
 ---
 
 # Write a spec

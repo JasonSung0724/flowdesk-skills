@@ -1,6 +1,6 @@
 ---
 name: api-design
-description: Design or review an HTTP/JSON API: resources, requests, responses, errors, versioning. Use before building endpoints, when writing a contract between services or frontend and backend, or when reviewing one.
+description: "Design or review an HTTP/JSON API: resources, requests, responses, errors, versioning. Use before building endpoints, when writing a contract between services or frontend and backend, or when reviewing one."
 ---
 
 # API design

@@ -1,6 +1,6 @@
 ---
 name: architecture-decision-records
-description: Record a significant technical decision: the context, the options, the choice and its consequences. Use when choosing between approaches that will be costly to reverse, or when someone will later ask 'why is it like this?'.
+description: "Record a significant technical decision: the context, the options, the choice and its consequences. Use when choosing between approaches that will be costly to reverse, or when someone will later ask 'why is it like this?'."
 ---
 
 # Architecture decision records

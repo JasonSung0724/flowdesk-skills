@@ -1,6 +1,6 @@
 ---
 name: finish-a-branch
-description: Wrap up finished work on a branch: clean commits, a clear description, and the right way to land it. Use when implementation is complete and it is time to commit, push or open a pull request.
+description: "Wrap up finished work on a branch: clean commits, a clear description, and the right way to land it. Use when implementation is complete and it is time to commit, push or open a pull request."
 ---
 
 # Finish a branch

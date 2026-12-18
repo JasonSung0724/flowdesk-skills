@@ -1,6 +1,6 @@
 ---
 name: git-workflow
-description: Use Git cleanly in a team: branches, commits, syncing, resolving conflicts, undoing mistakes. Use when starting work, committing, rebasing or merging, or when the repository is in a confusing state.
+description: "Use Git cleanly in a team: branches, commits, syncing, resolving conflicts, undoing mistakes. Use when starting work, committing, rebasing or merging, or when the repository is in a confusing state."
 ---
 
 # Git workflow

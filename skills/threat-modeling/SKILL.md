@@ -1,6 +1,6 @@
 ---
 name: threat-modeling
-description: Think through how a system or feature could be attacked before building it, and decide what to do about it. Use when designing something that handles sensitive data, money, authentication or outside input.
+description: "Think through how a system or feature could be attacked before building it, and decide what to do about it. Use when designing something that handles sensitive data, money, authentication or outside input."
 ---
 
 # Threat modeling

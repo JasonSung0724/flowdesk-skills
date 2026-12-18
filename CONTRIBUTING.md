@@ -6,7 +6,7 @@
    ```markdown
    ---
    name: my-skill
-   description: What it does and when to use it. Agents read this line to decide whether to load the skill.
+   description: "What it does and when to use it. Agents read this line to decide whether to load the skill."
    ---
 
    # My skill

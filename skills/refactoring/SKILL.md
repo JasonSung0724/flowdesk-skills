@@ -1,6 +1,6 @@
 ---
 name: refactoring
-description: Improve the structure of working code without changing what it does. Use when code is hard to change or understand, before adding a feature to tangled code, or when asked to clean up.
+description: "Improve the structure of working code without changing what it does. Use when code is hard to change or understand, before adding a feature to tangled code, or when asked to clean up."
 ---
 
 # Refactoring

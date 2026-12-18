@@ -1,6 +1,6 @@
 ---
 name: ui-ux-design
-description: Design or review a screen, flow or component so it is clear, calm and usable. Use when building new UI, restyling an existing one, or when the user says something looks off, crowded or confusing.
+description: "Design or review a screen, flow or component so it is clear, calm and usable. Use when building new UI, restyling an existing one, or when the user says something looks off, crowded or confusing."
 ---
 
 # UI/UX design

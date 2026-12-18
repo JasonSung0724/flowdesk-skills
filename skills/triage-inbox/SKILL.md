@@ -1,6 +1,6 @@
 ---
 name: triage-inbox
-description: Sort a pile of incoming items (messages, tickets, emails, notifications) into what needs action, by whom and when. Use when asked to go through an inbox, a channel, a ticket queue or a backlog.
+description: "Sort a pile of incoming items (messages, tickets, emails, notifications) into what needs action, by whom and when. Use when asked to go through an inbox, a channel, a ticket queue or a backlog."
 ---
 
 # Triage an inbox

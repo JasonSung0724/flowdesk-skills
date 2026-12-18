@@ -1,6 +1,6 @@
 ---
 name: frontend-implementation
-description: Build user interfaces well: component structure, state, data fetching, every UI state, performance. Use when implementing or reviewing screens and components in a web or app frontend.
+description: "Build user interfaces well: component structure, state, data fetching, every UI state, performance. Use when implementing or reviewing screens and components in a web or app frontend."
 ---
 
 # Frontend implementation

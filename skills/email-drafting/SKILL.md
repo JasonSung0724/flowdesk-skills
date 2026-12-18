@@ -1,6 +1,6 @@
 ---
 name: email-drafting
-description: Draft an email or message that gets read and answered. Use when writing or replying on the user's behalf: requests, follow-ups, declines, introductions, difficult news.
+description: "Draft an email or message that gets read and answered. Use when writing or replying on the user's behalf: requests, follow-ups, declines, introductions, difficult news."
 ---
 
 # Email drafting

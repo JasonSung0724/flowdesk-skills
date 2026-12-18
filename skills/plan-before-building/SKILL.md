@@ -1,6 +1,6 @@
 ---
 name: plan-before-building
-description: Turn a request into a short, checkable plan before writing code. Use for work that touches several files, has more than one reasonable approach, or would be expensive to redo.
+description: "Turn a request into a short, checkable plan before writing code. Use for work that touches several files, has more than one reasonable approach, or would be expensive to redo."
 ---
 
 # Plan before building

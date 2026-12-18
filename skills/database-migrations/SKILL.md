@@ -1,6 +1,6 @@
 ---
 name: database-migrations
-description: Change a database schema or backfill data safely, without downtime or data loss. Use when writing or reviewing a migration, adding or removing columns and indexes, or moving data.
+description: "Change a database schema or backfill data safely, without downtime or data loss. Use when writing or reviewing a migration, adding or removing columns and indexes, or moving data."
 ---
 
 # Database migrations

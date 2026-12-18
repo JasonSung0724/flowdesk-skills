@@ -1,6 +1,6 @@
 ---
 name: weekly-review
-description: Review the week and plan the next: what got done, what slipped, what matters now. Use at the end or start of a week, or when the task list feels out of control.
+description: "Review the week and plan the next: what got done, what slipped, what matters now. Use at the end or start of a week, or when the task list feels out of control."
 ---
 
 # Weekly review

@@ -1,6 +1,6 @@
 ---
 name: accessibility
-description: Make an interface usable with a keyboard, a screen reader, low vision and reduced motion, and audit an existing one. Use when building UI, before release, or when asked for an accessibility review (WCAG).
+description: "Make an interface usable with a keyboard, a screen reader, low vision and reduced motion, and audit an existing one. Use when building UI, before release, or when asked for an accessibility review (WCAG)."
 ---
 
 # Accessibility

@@ -1,6 +1,6 @@
 ---
 name: backend-implementation
-description: Build server-side features well: layering, validation, transactions, authorization, tests. Use when implementing or reviewing endpoints, services, background jobs or business rules.
+description: "Build server-side features well: layering, validation, transactions, authorization, tests. Use when implementing or reviewing endpoints, services, background jobs or business rules."
 ---
 
 # Backend implementation

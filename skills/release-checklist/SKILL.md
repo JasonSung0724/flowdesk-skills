@@ -1,6 +1,6 @@
 ---
 name: release-checklist
-description: Take a change to production safely: preparation, rollout, verification and rollback. Use when planning or performing a release or deploy.
+description: "Take a change to production safely: preparation, rollout, verification and rollback. Use when planning or performing a release or deploy."
 ---
 
 # Release checklist

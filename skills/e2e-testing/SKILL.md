@@ -1,6 +1,6 @@
 ---
 name: e2e-testing
-description: Write and maintain reliable end-to-end tests that drive a real app through its UI. Use when adding browser or app tests for critical user journeys, or fixing flaky ones.
+description: "Write and maintain reliable end-to-end tests that drive a real app through its UI. Use when adding browser or app tests for critical user journeys, or fixing flaky ones."
 ---
 
 # End-to-end testing

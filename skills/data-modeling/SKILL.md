@@ -1,6 +1,6 @@
 ---
 name: data-modeling
-description: Design a database schema: entities, relationships, constraints, indexes. Use when adding tables or collections, changing how data is stored, or reviewing a schema.
+description: "Design a database schema: entities, relationships, constraints, indexes. Use when adding tables or collections, changing how data is stored, or reviewing a schema."
 ---
 
 # Data modeling

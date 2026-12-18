@@ -1,6 +1,6 @@
 ---
 name: ux-copy
-description: Write the words in an interface: labels, buttons, empty states, errors, confirmations. Use when adding or reviewing UI text, or when wording is unclear, long or inconsistent.
+description: "Write the words in an interface: labels, buttons, empty states, errors, confirmations. Use when adding or reviewing UI text, or when wording is unclear, long or inconsistent."
 ---
 
 # UX copy

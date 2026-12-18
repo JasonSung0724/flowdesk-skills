@@ -1,6 +1,6 @@
 ---
 name: meeting-notes-to-actions
-description: Turn meeting notes, a transcript or a long thread into decisions and action items. Use after a meeting or discussion when someone needs to know what was agreed and who does what.
+description: "Turn meeting notes, a transcript or a long thread into decisions and action items. Use after a meeting or discussion when someone needs to know what was agreed and who does what."
 ---
 
 # Meeting notes to actions

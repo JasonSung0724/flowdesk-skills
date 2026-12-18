@@ -1,6 +1,6 @@
 ---
 name: product-spec
-description: Write a product spec: the problem, who has it, testable acceptance criteria and what is out of scope. Use when a request needs to become something a team can design, build and test.
+description: "Write a product spec: the problem, who has it, testable acceptance criteria and what is out of scope. Use when a request needs to become something a team can design, build and test."
 ---
 
 # Product spec

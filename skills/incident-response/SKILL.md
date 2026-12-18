@@ -1,6 +1,6 @@
 ---
 name: incident-response
-description: Handle a production incident: stabilize, communicate, find the cause, and learn from it. Use when something is broken for users, and afterwards for the write-up.
+description: "Handle a production incident: stabilize, communicate, find the cause, and learn from it. Use when something is broken for users, and afterwards for the write-up."
 ---
 
 # Incident response

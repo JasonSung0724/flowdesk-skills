@@ -1,6 +1,6 @@
 ---
 name: clear-updates
-description: Write a status update, a reply or a handoff note that the reader understands in one pass. Use for progress reports, answers to stakeholders, summaries of finished work and messages written on the user's behalf.
+description: "Write a status update, a reply or a handoff note that the reader understands in one pass. Use for progress reports, answers to stakeholders, summaries of finished work and messages written on the user's behalf."
 ---
 
 # Clear updates

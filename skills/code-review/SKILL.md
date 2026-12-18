@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Review a diff, branch or pull request for correctness, risk and clarity, or prepare your own change for review. Use before merging, when asked to review, or after finishing a piece of work.
+description: "Review a diff, branch or pull request for correctness, risk and clarity, or prepare your own change for review. Use before merging, when asked to review, or after finishing a piece of work."
 ---
 
 # Code review

@@ -1,6 +1,6 @@
 ---
 name: error-handling
-description: Handle failures deliberately: what to catch, what to surface, what to log, when to retry. Use when writing code that calls anything that can fail, or reviewing how a system behaves when things go wrong.
+description: "Handle failures deliberately: what to catch, what to surface, what to log, when to retry. Use when writing code that calls anything that can fail, or reviewing how a system behaves when things go wrong."
 ---
 
 # Error handling

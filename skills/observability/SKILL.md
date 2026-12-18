@@ -1,6 +1,6 @@
 ---
 name: observability
-description: Make a running system understandable from outside: logs, metrics, traces, alerts. Use when adding monitoring to a service, deciding what to log, or designing alerts that people will trust.
+description: "Make a running system understandable from outside: logs, metrics, traces, alerts. Use when adding monitoring to a service, deciding what to log, or designing alerts that people will trust."
 ---
 
 # Observability

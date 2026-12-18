@@ -1,6 +1,6 @@
 ---
 name: security-review
-description: Review code or a design for security weaknesses: injection, broken access control, secrets, unsafe data handling. Use before merging or releasing changes that touch input, auth, data, files or dependencies.
+description: "Review code or a design for security weaknesses: injection, broken access control, secrets, unsafe data handling. Use before merging or releasing changes that touch input, auth, data, files or dependencies."
 ---
 
 # Security review

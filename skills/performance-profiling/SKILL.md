@@ -1,6 +1,6 @@
 ---
 name: performance-profiling
-description: Find and fix what makes something slow or heavy, by measuring. Use for slow pages, endpoints, queries, jobs, builds or high memory or CPU.
+description: "Find and fix what makes something slow or heavy, by measuring. Use for slow pages, endpoints, queries, jobs, builds or high memory or CPU."
 ---
 
 # Performance profiling

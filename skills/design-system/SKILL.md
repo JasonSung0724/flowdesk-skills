@@ -1,6 +1,6 @@
 ---
 name: design-system
-description: Create, extend or apply a design system: tokens, components and their rules. Use when starting a product's UI foundations, adding a component, or bringing inconsistent screens into line.
+description: "Create, extend or apply a design system: tokens, components and their rules. Use when starting a product's UI foundations, adding a component, or bringing inconsistent screens into line."
 ---
 
 # Design system

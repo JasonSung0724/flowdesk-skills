@@ -1,6 +1,6 @@
 ---
 name: verify-before-done
-description: Prove that work is complete before saying so. Use before reporting a task finished, a bug fixed, tests passing, or a change ready to merge.
+description: "Prove that work is complete before saying so. Use before reporting a task finished, a bug fixed, tests passing, or a change ready to merge."
 ---
 
 # Verify before done

@@ -1,6 +1,6 @@
 ---
 name: writing-skills
-description: Write or improve an agent skill (a SKILL.md) so agents load it at the right moment and follow it well. Use when creating a new skill, or when an existing one is ignored, misapplied or too long.
+description: "Write or improve an agent skill (a SKILL.md) so agents load it at the right moment and follow it well. Use when creating a new skill, or when an existing one is ignored, misapplied or too long."
 ---
 
 # Writing skills

@@ -1,6 +1,6 @@
 ---
 name: systematic-debugging
-description: Find the real cause of a bug, test failure or unexpected behavior before changing code. Use for any defect, flaky test, crash, performance regression or 'it worked yesterday'.
+description: "Find the real cause of a bug, test failure or unexpected behavior before changing code. Use for any defect, flaky test, crash, performance regression or 'it worked yesterday'."
 ---
 
 # Systematic debugging

@@ -1,6 +1,6 @@
 ---
 name: scope-and-prioritize
-description: Decide what to do first and what to leave out when there is more wanted than can be done. Use for backlog ordering, cutting a feature to a first version, or choosing between requests.
+description: "Decide what to do first and what to leave out when there is more wanted than can be done. Use for backlog ordering, cutting a feature to a first version, or choosing between requests."
 ---
 
 # Scope and prioritize

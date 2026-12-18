@@ -1,6 +1,6 @@
 ---
 name: bug-report
-description: Write a bug report that can be acted on without a conversation, or turn a vague complaint into one. Use when filing a defect, sending work back with a failure, or triaging 'it doesn't work'.
+description: "Write a bug report that can be acted on without a conversation, or turn a vague complaint into one. Use when filing a defect, sending work back with a failure, or triaging 'it doesn't work'."
 ---
 
 # Bug report

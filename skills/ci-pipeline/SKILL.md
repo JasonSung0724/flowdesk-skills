@@ -1,6 +1,6 @@
 ---
 name: ci-pipeline
-description: Set up or improve continuous integration and delivery: what runs on each change, in what order, and how to keep it fast and trustworthy. Use when adding or fixing CI, or when builds are slow or flaky.
+description: "Set up or improve continuous integration and delivery: what runs on each change, in what order, and how to keep it fast and trustworthy. Use when adding or fixing CI, or when builds are slow or flaky."
 ---
 
 # CI pipeline

@@ -1,6 +1,6 @@
 ---
 name: test-first
-description: Write the failing test before the code. Use when adding behavior, fixing a bug, or changing logic that has (or should have) tests.
+description: "Write the failing test before the code. Use when adding behavior, fixing a bug, or changing logic that has (or should have) tests."
 ---
 
 # Test first

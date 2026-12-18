@@ -20,7 +20,16 @@ def front(text, where):
     out = {}
     for line in m.group(1).splitlines():
         k, _, v = line.partition(":")
-        out[k.strip()] = v.strip()
+        v = v.strip()
+        # Values are JSON-quoted strings (valid YAML), so a colon or a # inside can't break the frontmatter.
+        if k.strip() == "description":
+            try:
+                v = json.loads(v)
+            except Exception:
+                fail(f"{where}: put the description in double quotes")
+            if not isinstance(v, str):
+                fail(f"{where}: the description must be a quoted string")
+        out[k.strip()] = v
     return out
 
 

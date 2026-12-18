@@ -1,6 +1,6 @@
 ---
 name: test-plan
-description: Plan what to test for a feature or change, derived from its requirements and risks. Use before testing a feature, when writing test cases from acceptance criteria, or when deciding how much testing is enough.
+description: "Plan what to test for a feature or change, derived from its requirements and risks. Use before testing a feature, when writing test cases from acceptance criteria, or when deciding how much testing is enough."
 ---
 
 # Test plan

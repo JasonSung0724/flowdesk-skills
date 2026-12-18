@@ -1,6 +1,6 @@
 ---
 name: task-breakdown
-description: Break a large or vague piece of work into small, concrete tasks that can be started and finished. Use when a goal feels too big, when planning a project, or when turning a request into a task list.
+description: "Break a large or vague piece of work into small, concrete tasks that can be started and finished. Use when a goal feels too big, when planning a project, or when turning a request into a task list."
 ---
 
 # Task breakdown

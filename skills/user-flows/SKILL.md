@@ -1,6 +1,6 @@
 ---
 name: user-flows
-description: Map how a person gets a job done step by step, with every screen and state on the way. Use before designing or building a multi-step feature, or when a flow feels confusing.
+description: "Map how a person gets a job done step by step, with every screen and state on the way. Use before designing or building a multi-step feature, or when a flow feels confusing."
 ---
 
 # User flows

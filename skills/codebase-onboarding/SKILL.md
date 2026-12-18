@@ -1,6 +1,6 @@
 ---
 name: codebase-onboarding
-description: Get oriented in an unfamiliar codebase fast and reliably before changing it. Use when starting in a new repository, a new area of a large one, or when asked how something works.
+description: "Get oriented in an unfamiliar codebase fast and reliably before changing it. Use when starting in a new repository, a new area of a large one, or when asked how something works."
 ---
 
 # Codebase onboarding
