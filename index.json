@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "clear-updates",
+      "category": "daily",
+      "description": "Write a status update, a reply or a handoff note that the reader understands in one pass. Use for progress reports, answers to stakeholders, summaries of finished work and messages written on the user's behalf.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "code-review",
+      "category": "development",
+      "description": "Review a diff, branch or pull request for correctness, risk and clarity, or prepare your own change for review. Use before merging, when asked to review, or after finishing a piece of work.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "finish-a-branch",
+      "category": "development",
+      "description": "Wrap up finished work on a branch: clean commits, a clear description, and the right way to land it. Use when implementation is complete and it is time to commit, push or open a pull request.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "meeting-notes-to-actions",
+      "category": "daily",
+      "description": "Turn meeting notes, a transcript or a long thread into decisions and action items. Use after a meeting or discussion when someone needs to know what was agreed and who does what.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "plan-before-building",
+      "category": "development",
+      "description": "Turn a request into a short, checkable plan before writing code. Use for work that touches several files, has more than one reasonable approach, or would be expensive to redo.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "research-brief",
+      "category": "daily",
+      "description": "Research a question across several sources and report a sourced, decision-ready answer. Use for comparisons, 'what are the options', background on a topic, or checking a claim.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "surgical-changes",
+      "category": "development",
+      "description": "Keep a change limited to what was asked, in the style of the code around it. Use whenever editing an existing codebase.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "systematic-debugging",
+      "category": "development",
+      "description": "Find the real cause of a bug, test failure or unexpected behavior before changing code. Use for any defect, flaky test, crash, performance regression or 'it worked yesterday'.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "test-first",
+      "category": "development",
+      "description": "Write the failing test before the code. Use when adding behavior, fixing a bug, or changing logic that has (or should have) tests.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "triage-inbox",
+      "category": "daily",
+      "description": "Sort a pile of incoming items (messages, tickets, emails, notifications) into what needs action, by whom and when. Use when asked to go through an inbox, a channel, a ticket queue or a backlog.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "ui-ux-design",
+      "category": "design",
+      "description": "Design or review a screen, flow or component so it is clear, calm and usable. Use when building new UI, restyling an existing one, or when the user says something looks off, crowded or confusing.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "verify-before-done",
+      "category": "development",
+      "description": "Prove that work is complete before saying so. Use before reporting a task finished, a bug fixed, tests passing, or a change ready to merge.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "write-a-spec",
+      "category": "development",
+      "description": "Write or update a specification others will build on: what a part does, its interface and its rules. Use when work defines a contract, a data model or a design that later work depends on.",
+      "version": 1,
+      "author": "Flowdesk",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}
